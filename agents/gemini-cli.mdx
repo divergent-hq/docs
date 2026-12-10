@@ -1,0 +1,31 @@
+---
+title: "Gemini CLI"
+description: "Connect Gemini CLI to the Divergent MCP server."
+---
+
+import McpAddress from '/snippets/mcp-address.mdx';
+import FirstTask from '/snippets/first-task.mdx';
+
+<McpAddress />
+
+## Add the server
+
+In a terminal, run:
+
+```bash
+gemini mcp add --transport http --scope user divergent https://mcp.usedivergent.com/mcp
+```
+
+`--scope user` adds Divergent for every project. Without it, Gemini CLI adds it to the current project only.
+
+## Sign in
+
+Start Gemini CLI and run:
+
+```text
+/mcp auth divergent
+```
+
+A browser opens. Sign in to Divergent and pick your workspace. Run the same command again if your sign-in expires.
+
+<FirstTask />

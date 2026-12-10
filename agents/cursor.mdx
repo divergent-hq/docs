@@ -1,0 +1,33 @@
+---
+title: "Cursor"
+description: "Connect Cursor to the Divergent MCP server."
+---
+
+import McpAddress from '/snippets/mcp-address.mdx';
+import FirstTask from '/snippets/first-task.mdx';
+
+<McpAddress />
+
+## Add the server
+
+Create `~/.cursor/mcp.json` to use Divergent in every project, or `.cursor/mcp.json` in one project:
+
+```json
+{
+  "mcpServers": {
+    "divergent": {
+      "url": "https://mcp.usedivergent.com/mcp"
+    }
+  }
+}
+```
+
+If the file already lists other servers, add the `divergent` entry next to them.
+
+## Sign in
+
+Open Cursor's MCP settings. The **divergent** server asks you to log in. Click it. A browser opens. Sign in to Divergent and pick your workspace.
+
+Cursor has no row of its own on **Connect your agents**. It shows as **Other MCP client**.
+
+<FirstTask />

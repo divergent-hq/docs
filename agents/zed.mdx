@@ -1,0 +1,31 @@
+---
+title: "Zed"
+description: "Connect Zed's agent to the Divergent MCP server."
+---
+
+import McpAddress from '/snippets/mcp-address.mdx';
+import FirstTask from '/snippets/first-task.mdx';
+
+<McpAddress />
+
+## Add the server
+
+Open **Settings › AI › MCP Servers**. Click **Add Server**, then **Add Remote Server**, and enter the MCP address. Zed writes this to your settings file:
+
+```json
+{
+  "context_servers": {
+    "divergent": {
+      "url": "https://mcp.usedivergent.com/mcp"
+    }
+  }
+}
+```
+
+Do not add an `Authorization` header.
+
+## Sign in
+
+With no `Authorization` header, Zed asks you to sign in with the standard MCP OAuth flow. Sign in to Divergent and pick your workspace.
+
+<FirstTask />

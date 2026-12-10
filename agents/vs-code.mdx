@@ -1,0 +1,32 @@
+---
+title: "VS Code"
+description: "Connect GitHub Copilot agent mode in VS Code to the Divergent MCP server."
+---
+
+import McpAddress from '/snippets/mcp-address.mdx';
+import FirstTask from '/snippets/first-task.mdx';
+
+<McpAddress />
+
+## Add the server
+
+Run **MCP: Add Server** from the Command Palette and follow the guided setup. Or add Divergent to an `mcp.json` file yourself: `.vscode/mcp.json` in a workspace, or your user file from **MCP: Open User Configuration**.
+
+```json
+{
+  "servers": {
+    "divergent": {
+      "type": "http",
+      "url": "https://mcp.usedivergent.com/mcp"
+    }
+  }
+}
+```
+
+## Sign in
+
+On first use, VS Code opens a browser for the OAuth sign-in. Sign in to Divergent and pick your workspace.
+
+In the Chat view, use agent mode and pick the Divergent tools with the **Select Tools** button. **MCP: List Servers** shows the server and its state.
+
+<FirstTask />

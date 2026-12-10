@@ -1,0 +1,45 @@
+---
+title: "opencode"
+description: "Connect opencode to the Divergent MCP server."
+---
+
+import McpAddress from '/snippets/mcp-address.mdx';
+import FirstTask from '/snippets/first-task.mdx';
+
+<McpAddress />
+
+## Add the server
+
+In a terminal, run:
+
+```bash
+opencode mcp add divergent --url https://mcp.usedivergent.com/mcp --global
+```
+
+`--global` writes to your global config, so Divergent works in every project. Leave it out to add the server to the current project only.
+
+Or add it to `opencode.json` yourself:
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "divergent": {
+      "type": "remote",
+      "url": "https://mcp.usedivergent.com/mcp"
+    }
+  }
+}
+```
+
+## Sign in
+
+```bash
+opencode mcp auth divergent
+```
+
+A browser opens. Sign in to Divergent and pick your workspace. Inside opencode, `/mcps` starts the same sign-in.
+
+On **Connect your agents**, the OpenCode row shows **Connected**.
+
+<FirstTask />

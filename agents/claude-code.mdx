@@ -1,0 +1,33 @@
+---
+title: "Claude Code"
+description: "Connect Claude Code to the Divergent MCP server."
+---
+
+import McpAddress from '/snippets/mcp-address.mdx';
+import FirstTask from '/snippets/first-task.mdx';
+
+<McpAddress />
+
+## Add the server
+
+In a terminal, run:
+
+```bash
+claude mcp add --transport http divergent https://mcp.usedivergent.com/mcp
+```
+
+Add `--scope user` to use Divergent in every project, not only the current one.
+
+## Sign in
+
+Start Claude Code and run:
+
+```text
+/mcp
+```
+
+Pick **divergent** and choose to authenticate. A browser opens. Sign in to Divergent and pick your workspace. Back in Claude Code, the server shows as connected.
+
+On **Connect your agents**, the Claude Code row shows **Connected**.
+
+<FirstTask />

@@ -1,0 +1,21 @@
+---
+title: "All agents"
+description: "Every agent with a guide, how it connects to Divergent, and how it signs in."
+---
+
+Divergent is one remote MCP server. Any agent that can connect to a remote MCP server over HTTP and sign in with OAuth can use it. These agents have a guide.
+
+| Agent | How to connect | OAuth sign-in | Guide |
+| --- | --- | --- | --- |
+| Claude Code | `claude mcp add --transport http` | Yes, from `/mcp` | [Claude Code](/agents/claude-code) |
+| Claude (claude.ai and Claude Desktop) | Custom connector in **Customize › Connectors** | Yes, the **Connect** button | [Claude connectors](/agents/claude-connectors) |
+| ChatGPT | Custom MCP server in **Plugins** (Business, Enterprise and Edu, on the web) | Yes | [ChatGPT](/agents/chatgpt) |
+| Codex | `codex mcp add --url` | Yes, `codex mcp login` | [Codex](/agents/codex) |
+| Cursor | `mcp.json` | Yes, from Cursor's MCP settings | [Cursor](/agents/cursor) |
+| Gemini CLI | `gemini mcp add --transport http` | Yes, `/mcp auth` | [Gemini CLI](/agents/gemini-cli) |
+| opencode | `opencode mcp add --url` | Yes, `opencode mcp auth` | [opencode](/agents/opencode) |
+| VS Code (Copilot agent mode) | `mcp.json` | Yes, a browser opens on first use | [VS Code](/agents/vs-code) |
+| Windsurf (now Devin Desktop) | **Customize › MCPs**, or `mcp_config.json` | Yes, a browser sign-in | [Windsurf](/agents/windsurf) |
+| Zed | **Settings › AI › MCP Servers** | Yes, Zed asks you to sign in | [Zed](/agents/zed) |
+
+Every guide uses the same MCP address, checks the connection with `whoami`, and ends with a first task.

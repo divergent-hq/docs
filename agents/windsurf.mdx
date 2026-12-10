@@ -1,0 +1,34 @@
+---
+title: "Windsurf"
+description: "Connect Windsurf, now Devin Desktop, to the Divergent MCP server."
+---
+
+import McpAddress from '/snippets/mcp-address.mdx';
+import FirstTask from '/snippets/first-task.mdx';
+
+<McpAddress />
+
+Windsurf is now Devin Desktop. Its documentation moved to docs.devin.ai.
+
+## Add the server
+
+Open the **Customize** page from the Agents window and click **MCPs**. Or add Divergent to your user file, `~/.config/devin/mcp_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "divergent": {
+      "url": "https://mcp.usedivergent.com/mcp",
+      "transport": "http"
+    }
+  }
+}
+```
+
+For one project only, use `.devin/mcp_config.json` in the project.
+
+## Sign in
+
+The server signs in through a browser. Sign in to Divergent and pick your workspace. If the sign-in expires, the server shows **Needs authentication**. Click **Authenticate** to sign in again.
+
+<FirstTask />

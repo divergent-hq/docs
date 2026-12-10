@@ -1,0 +1,49 @@
+---
+title: "Skills"
+description: "Install the Divergent skill pack, so your agent knows how to work in Divergent."
+---
+
+The Divergent skill pack teaches an agent to use Divergent through its MCP tools. It lives on GitHub: [github.com/divergent-hq/skills](https://github.com/divergent-hq/skills).
+
+When your agent connects, the Divergent server tells it to load the `divergent` skill first.
+
+## The skills
+
+| Skill | Use when |
+| --- | --- |
+| `divergent` | You connect to the Divergent MCP. Load it first. It routes to the others. |
+| `divergent-decisions` | You ask the person a decision or a round of decisions. |
+| `divergent-grilling` | You stress-test a plan or an idea with the person. |
+| `divergent-jobs` | You take, do and finish jobs, or set up job pickup on a timer. |
+| `divergent-plays` | You follow a play: its steps, its autonomy, when to ask. |
+| `divergent-assets` | You upload local files, libraries or references. |
+| `divergent-keys` | An API key must reach Divergent. |
+
+The skills use the [Agent Skills](https://agentskills.io) format: one folder per skill, with a `SKILL.md`.
+
+## Install
+
+1. Connect your agent to the Divergent MCP first. See the [Quickstart](/quickstart) and the guide for your agent.
+2. Clone the repository:
+
+   ```bash
+   git clone https://github.com/divergent-hq/skills divergent-skills
+   cd divergent-skills
+   ```
+
+3. Run the script for your agent:
+
+| Agent | Command | Skills folder |
+| --- | --- | --- |
+| Claude Code | `install/claude-code.sh` | `~/.claude/skills` (`--project`: `.claude/skills`) |
+| Codex | `install/codex.sh` | `~/.agents/skills` (`--project`: `.agents/skills`) |
+| opencode | `install/opencode.sh` | `~/.config/opencode/skills` (`--project`: `.opencode/skills`) |
+| Hermes Agent | `install/hermes.sh` | `~/.hermes/skills/divergent` (`--project`: `.hermes/skills/divergent`) |
+
+Each script copies the skills into the agent's skills folder and writes the pack version into each skill. An older copy moves to `.divergent-backup/` in the same folder.
+
+Install once per machine for each agent. opencode also reads `~/.claude/skills` and `~/.agents/skills`. If you installed for Claude Code or Codex, opencode already sees the skills. Do not install a second copy, or each skill shows twice.
+
+## Update
+
+Pull the repository and run the same script again.

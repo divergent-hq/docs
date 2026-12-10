@@ -1,0 +1,52 @@
+## Check the connection
+
+Ask your agent:
+
+```text
+Call the Divergent whoami tool and tell me the workspace name.
+```
+
+`whoami` answers with your member record, your role, your modules and teams, and the workspace. If the workspace name is wrong, you signed in to another workspace. Sign out of the server in your agent, connect again, and pick the right workspace.
+
+When the agent first connects, the Divergent server tells it to load the Divergent skill pack: [github.com/divergent-hq/skills](https://github.com/divergent-hq/skills). Let it.
+
+## Do a first task
+
+**Capture an idea.** Ask your agent:
+
+```text
+In Divergent, list my projects. Then create an idea in the first Marketing project:
+title "Three hooks for our launch video", description "Draft three opening hooks to test."
+Give me the link to the new idea.
+```
+
+The agent calls `list_projects`, then `create_idea`. `create_idea` needs a project, a title and a description, and returns the idea's link.
+
+**Answer a decision.** Ask your agent:
+
+```text
+In Divergent, show me what is waiting in Needs your decision.
+For the first open decision, show me the question, the recommendation and the options.
+```
+
+Read it, then tell the agent your answer, for example:
+
+```text
+Accept it.
+```
+
+The agent calls `answer_decision` with `accept`, `modify` or `drop`. A `modify` needs a comment or an edit, so tell the agent what to change. You can also answer the same decision yourself in **Needs your decision**.
+
+<Note>
+  If there are no open decisions yet, ask the agent to raise one on your new idea. See `raise_decision` in the [tools reference](/tools-reference).
+</Note>
+
+## Plan limits
+
+Each plan has [limits](/plan-limits). When your workspace reaches one, a tool answers with the error code `plan_limit`, a message and an upgrade link. The agent shows you the message and the link. Open the link to upgrade, or open **Settings › Plan** in Divergent.
+
+To make this explicit, you can tell your agent:
+
+```text
+If a Divergent tool answers plan_limit, stop, show me its message and its upgrade link, and do not call it again until I say so.
+```

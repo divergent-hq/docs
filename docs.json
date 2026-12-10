@@ -1,0 +1,83 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Divergent",
+  "colors": {
+    "primary": "#0A0A0A",
+    "light": "#FAFAFA",
+    "dark": "#0A0A0A"
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "favicon": "/favicon.svg",
+  "fonts": {
+    "family": "Inter"
+  },
+  "background": {
+    "color": {
+      "light": "#FFFFFF",
+      "dark": "#1F2023"
+    }
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get started",
+        "pages": [
+          "index",
+          "quickstart",
+          "skills"
+        ]
+      },
+      {
+        "group": "Connect your agent",
+        "pages": [
+          "agents/index",
+          "agents/claude-code",
+          "agents/claude-connectors",
+          "agents/chatgpt",
+          "agents/codex",
+          "agents/cursor",
+          "agents/gemini-cli",
+          "agents/opencode",
+          "agents/vs-code",
+          "agents/windsurf",
+          "agents/zed"
+        ]
+      },
+      {
+        "group": "Reference",
+        "pages": [
+          "tools-reference",
+          "plan-limits"
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "type": "github",
+        "href": "https://github.com/divergent-hq/skills"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Open Divergent",
+      "href": "https://app.usedivergent.com"
+    }
+  },
+  "seo": {
+    "metatags": {
+      "canonical": "https://docs.usedivergent.com"
+    }
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/Divergent__hq",
+      "linkedin": "https://www.linkedin.com/company/divergent-hq"
+    }
+  }
+}

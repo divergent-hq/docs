@@ -1,0 +1,32 @@
+---
+title: "Quickstart"
+description: "Connect an agent to Divergent, check the connection, and make your first decision."
+---
+
+import McpAddress from '/snippets/mcp-address.mdx';
+import FirstTask from '/snippets/first-task.mdx';
+
+<Steps>
+  <Step title="Sign in to Divergent">
+    Open [app.usedivergent.com](https://app.usedivergent.com) and sign in.
+  </Step>
+  <Step title="Copy the connect prompt">
+    Open **Get set up**, then **Connect your agents**. Click **Copy prompt for Claude**. The prompt works in every agent. It reads like this:
+
+    ```text
+    Connect to Divergent. Add the MCP server at https://mcp.usedivergent.com/mcp, sign in as me,
+    then call whoami and tell me the workspace name. Workspace id: <your workspace id>
+    ```
+  </Step>
+  <Step title="Paste it into your agent">
+    Paste the prompt into your agent. The agent adds the server and a browser opens for you to sign in. The row for your agent on **Connect your agents** changes from **Waiting** to **Connected**.
+  </Step>
+</Steps>
+
+If your agent cannot add an MCP server by itself, follow the guide for it:
+
+See [All agents](/agents) for a guide to each agent.
+
+<McpAddress />
+
+<FirstTask />

@@ -1,0 +1,38 @@
+---
+title: "Codex"
+description: "Connect the Codex CLI to the Divergent MCP server."
+---
+
+import McpAddress from '/snippets/mcp-address.mdx';
+import FirstTask from '/snippets/first-task.mdx';
+
+<McpAddress />
+
+## Add the server
+
+In a terminal, run:
+
+```bash
+codex mcp add divergent --url https://mcp.usedivergent.com/mcp
+```
+
+This writes the server to `~/.codex/config.toml`:
+
+```toml
+[mcp_servers.divergent]
+url = "https://mcp.usedivergent.com/mcp"
+```
+
+## Sign in
+
+```bash
+codex mcp login divergent
+```
+
+A browser opens. Sign in to Divergent and pick your workspace. Codex prints `Successfully logged in to MCP server 'divergent'.` Start a new Codex session to use it.
+
+On a machine with no browser, add `--no-browser` and paste the callback address back into the terminal.
+
+On **Connect your agents**, the Codex row shows **Connected**.
+
+<FirstTask />

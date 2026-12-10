@@ -1,0 +1,18 @@
+# The docs checks: the Mintlify build and broken links (DIV-1789). Nothing else runs on this repository.
+name: Docs checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm i -g mint@4.3.156
+      - run: mint validate
+      - run: mint broken-links --check-anchors
